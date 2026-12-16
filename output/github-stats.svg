@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Behnam Asadi's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 528, Total Commits  : 19160, Total PRs: 1575, Total Issues: 1690, Contributed to (last year): 2</desc>
+        <desc id="descId">Total Stars Earned: 528, Total Commits  : 19223, Total PRs: 1612, Total Issues: 1723, Contributed to (last year): 2</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 8.638973062976204;
+        stroke-dashoffset: 8.63896999924723;
       }
     }
   
